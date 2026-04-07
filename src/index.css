@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Noto Sans JP', sans-serif;
+}
+
+.correct-char { color: #22c55e; }
+.wrong-char   { color: #ef4444; background: #fee2e2; border-radius: 2px; }
+.pending-char { color: #94a3b8; }
+
+@keyframes pop {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.15); }
+  100% { transform: scale(1); }
+}
+.pop { animation: pop 0.3s ease; }
